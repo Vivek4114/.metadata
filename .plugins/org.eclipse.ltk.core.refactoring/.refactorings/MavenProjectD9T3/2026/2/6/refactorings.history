@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete 2 elements from project &apos;MavenProjectD9T3&apos;&#x0D;&#x0A;- Original project: &apos;MavenProjectD9T3&apos;&#x0D;&#x0A;- Original elements:&#x0D;&#x0A;     com.nit.sbean.AccountBalanceManager.java&#x0D;&#x0A;     com.nit.sbean.TransactionService.java" description="Delete elements" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.nit.sbean{AccountBalanceManager.java" element2="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.nit.sbean{TransactionService.java" elements="2" flags="589830" id="org.eclipse.jdt.ui.delete" resources="0" stamp="1770101961772" subPackages="false" version="1.0"/>
+</session>

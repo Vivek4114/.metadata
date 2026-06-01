@@ -1,0 +1,45 @@
+package com.nit.runner;
+
+import java.util.Scanner;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.CommandLineRunner;
+import org.springframework.stereotype.Component;
+
+import com.nit.service.FileStrogageService;
+
+@Component
+public class LobStorageRunner implements CommandLineRunner {
+
+	Scanner sc = new Scanner(System.in);
+	@Autowired
+	FileStrogageService service;
+
+	@Override
+	public void run(String... args) throws Exception {
+
+//		System.out.println("Enter the text File path : ");
+//		System.out.println("Enter the image File path : ");
+		String textFilePath = "D:\\TextImageFilesLobs\\hello.txt";
+		String imagefilePath = "D:\\TextImageFilesLobs\\img1.png";
+
+		try {
+			System.out.println("LobStorageRunner.run()");
+		service.storeFileAndImage(textFilePath, imagefilePath);
+		System.out.println("s");
+		}
+		catch(Exception e) {
+			e.printStackTrace();
+		}
+
+		System.out.println("Enter the Id : ");
+		Long id = Long.parseLong(sc.nextLine());
+		System.out.println("Enter the text File path : ");
+		String outputTextPath = sc.nextLine();
+		System.out.println("Enter the image File path : ");
+		String outputImagePath = sc.nextLine();		
+		service.retrieveAndWriteToDisk(id, outputTextPath, outputImagePath);
+
+	}
+
+}

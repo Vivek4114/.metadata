@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete 4 elements from project &apos;LabTaskDay6Task2&apos;&#x0D;&#x0A;- Original project: &apos;LabTaskDay6Task2&apos;&#x0D;&#x0A;- Original elements:&#x0D;&#x0A;     com.nit.service.CardPaymentService.java&#x0D;&#x0A;     com.nit.service.PaymentProcessor.java&#x0D;&#x0A;     com.nit.service.PaymentService.java&#x0D;&#x0A;     com.nit.service.UpiPaymentService.java" description="Delete elements" element1="/src&lt;com.nit.service{CardPaymentService.java" element2="/src&lt;com.nit.service{PaymentProcessor.java" element3="/src&lt;com.nit.service{UpiPaymentService.java" element4="/src&lt;com.nit.service{PaymentService.java" elements="4" flags="589830" id="org.eclipse.jdt.ui.delete" resources="0" stamp="1769496668693" subPackages="false" version="1.0"/>
+</session>

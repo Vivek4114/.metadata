@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;SBMSDay34_MVCProj1&apos; to &apos;SBMSDay35_MVCProj1&apos;" description="Rename resource &apos;SBMSDay34_MVCProj1&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/SBMSDay34_MVCProj1" name="SBMSDay35_MVCProj1" stamp="1775238919102" updateReferences="true"/>&#x0A;<refactoring comment="Delete resource &apos;SBMSDay35_MVCProj1&apos;" deleteContents="true" description="Delete resource &apos;SBMSDay35_MVCProj1&apos;" element1="/SBMSDay35_MVCProj1" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1775238977461"/>
+</session>

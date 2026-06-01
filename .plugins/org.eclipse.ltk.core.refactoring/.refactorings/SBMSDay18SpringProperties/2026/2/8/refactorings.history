@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;com.nit.main&apos; to &apos;com.nit&apos;&#x0D;&#x0A;- Original project: &apos;SBMSDay18SpringProperties&apos;&#x0D;&#x0A;- Original element: &apos;SBMSDay18SpringProperties/src/main/java/com.nit.main&apos;&#x0D;&#x0A;- Renamed element: &apos;SBMSDay18SpringProperties/src/main/java/com.nit&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;com.nit.main&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.nit.main" name="com.nit" qualified="false" references="true" stamp="1771569373585" textual="false" version="1.0"/>
+</session>

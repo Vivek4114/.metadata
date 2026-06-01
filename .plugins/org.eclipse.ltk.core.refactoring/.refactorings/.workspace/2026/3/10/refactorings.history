@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;SBMSDay25_jpaRespositor&apos; to &apos;SBMSDay25_Task2jpaRespositor&apos;" description="Rename resource &apos;SBMSDay25_jpaRespositor&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/SBMSDay25_jpaRespositor" name="SBMSDay25_Task2jpaRespositor" stamp="1772780279251" updateReferences="true"/>
+</session>
